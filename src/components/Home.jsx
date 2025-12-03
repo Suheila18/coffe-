@@ -10,7 +10,6 @@ function Home (){
             <li className=" hover:bg-yellow-600 hover:px-4 hover:rounded-2xl text-white">Home</li>
             <li className=" hover:bg-yellow-600 hover:px-4 hover:rounded-2xl  text-white">About</li>
             <li className=" hover:bg-yellow-600 hover:px-4 hover:rounded-2xl  text-white">Menu</li>
-            <li className=" hover:bg-yellow-600 hover:px-4 hover:rounded-2xl  text-white">Testimonials</li>
             <li className=" hover:bg-yellow-600 hover:px-4 hover:rounded-2xl  text-white">Gallery</li>
             <li className=" hover:bg-yellow-600 hover:px-4 hover:rounded-2xl  text-white">Contact</li>
         </ul>
